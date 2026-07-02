@@ -1,0 +1,30 @@
+﻿@model mvcloginform.Models.login
+@{
+    ViewBag.Title = "Login";
+}
+
+<h2>Login</h2>
+<div class="card-body">
+    @using (Html.BeginForm("login", "login", FormMethod.Post))
+    {
+        <div class="mb-3">
+            @Html.LabelFor(m => m.name, new { @class = "form-label" })
+            @Html.TextBoxFor(m => m.name, new { @class = "form-control" })
+            @Html.ValidationMessageFor(m => m.name)
+        </div>
+        <div>
+            @Html.LabelFor(m => m.password, new {@class="forn-label"})
+            @Html.TextBoxFor(m => m.password, new {@class="form-control"})
+            @Html.ValidationMessageFor(m => m.password,"", new { @class = "text-danger" })
+        </div>
+        <div>
+            <input type="submit" value="login" class="btn btn-success" />
+        </div>
+        <div>
+            @ViewBag.message
+        </div>
+
+
+    }
+</div>
+
