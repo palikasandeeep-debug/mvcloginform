@@ -23,7 +23,7 @@ namespace mvcloginform.Controllers
         {
             if(ModelState.IsValid)
             {
-                if(model.name=="sandeep" && model.password=="123")
+                if(model.name=="palika" && model.password=="123")
                 {
                     ViewBag.message="log in sucesss";
 
